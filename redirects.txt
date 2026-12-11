@@ -1,0 +1,25 @@
+Old address on educo.ie -> new page. Set these up as 301 redirects.
+/who-we-are/  ->  /about.html
+/schools/  ->  /schools.html
+/schools/assam/  ->  /schools.html#today
+/schools/kolkata/  ->  /schools.html#today
+/schools/mumbai/  ->  /schools.html#today
+/schools/west-bengal/  ->  /schools.html#today
+/schools/future-projects/  ->  /schools.html#coming
+/pengaree-school/  ->  /school-st-xaviers.html
+/konapathar/  ->  /school-st-stanislaus.html
+/bogapani/  ->  /school-prabhat-tara.html
+/tangra/  ->  /tangra.html
+/saibaba-path/  ->  /school-saibaba.html
+/muskaan-school/  ->  /school-muskaan.html
+/st-peter-st-pauls/  ->  /school-st-peter-paul.html
+/st-thomas/  ->  /school-st-thomas.html
+/washabari/  ->  /school-st-marys.html
+/silliguri/  ->  /schools.html#coming
+/st-conleths/  ->  /schools.html#today
+/media/  ->  /media.html
+/media/photos/  ->  /media.html#photos
+/media/videos/  ->  /media.html#videos
+/annual-reports/  ->  /media.html#reports
+/donate/  ->  /donate.html
+/contact-educo/  ->  /about.html#contact
